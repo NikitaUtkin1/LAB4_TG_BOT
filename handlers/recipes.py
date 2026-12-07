@@ -18,7 +18,6 @@ def register_recipes_handler(bot):
         user_id = message.from_user.id
         state = user_states.get(user_id, "menu")
 
-        # Если бот не ждет названия блюда - просим нажать кнопку
         if state != "waiting_for_dish":
             bot.send_message(message.chat.id,
                              "Пожалуйста, нажми кнопку «🍲 Найти рецепт», чтобы я понял, что ты хочешь кушать.")
@@ -40,5 +39,4 @@ def register_recipes_handler(bot):
             print(f"Неизвестная ошибка: {e}")
             bot.send_message(message.chat.id, "Произошла непредвиденная ошибка. Попробуйте позже.")
 
-        # После поиска возвращаем в меню
         user_states[user_id] = "waiting_for_dish"

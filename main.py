@@ -4,7 +4,6 @@ from handlers.start import register_start_handler
 from handlers.settings import register_settings_handler
 from handlers.recipes import register_recipes_handler
 
-# Создаем бота
 bot = telebot.TeleBot(TOKEN)
 
 # Регистрируем все обработчики
