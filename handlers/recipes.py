@@ -41,4 +41,4 @@ def register_recipes_handler(bot):
             bot.send_message(message.chat.id, "Произошла непредвиденная ошибка. Попробуйте позже.")
 
         # После поиска возвращаем в меню
-        user_states[user_id] = "menu"
+        user_states[user_id] = "waiting_for_dish"
